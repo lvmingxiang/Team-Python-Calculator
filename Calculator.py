@@ -1,5 +1,6 @@
 # This function adds two numbers
-# NAME: M McMahon
+# Student ID: 20119455
+# NAME: Huang Yufan
 
 def add(x, y):
     return x + y
